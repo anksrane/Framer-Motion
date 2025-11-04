@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import {motion, AnimatePresence} from "framer-motion";
 
 function BasicOfMotion() {
-    const [isVisible,setIsvisible]=useState(true);
+    const [isVisible,setIsvisible]=useState(false);
   return (
     <div style={{
         display:"grid",
@@ -22,17 +22,20 @@ function BasicOfMotion() {
                 initial={{
                     rotate:"0deg",
                     scale: 0,
-                    y:0
+                    y:0,
+                    x:0
                 }}
                 animate={{
                     rotate:"180deg",
                     scale:1,
-                    y:[0,150,-150,-150,0]
+                    y:[0,150,-150,-150,0],
+                    x:400
                 }}
                 exit={{
                     rotate:"0deg",
                     scale:0,
-                    y:0
+                    y:0,
+                    x:0
                 }}
                 transition={{
                     duration:1,
@@ -42,7 +45,7 @@ function BasicOfMotion() {
                 style={{
                     width:150,
                     height:150,
-                    background:"black"
+                    background:"red"
                 }}
             ></motion.div>
         )}
